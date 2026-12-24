@@ -4,6 +4,8 @@
 HopHacks · Johns Hopkins University  
 September 18–20, 2026
 
+**Evidence:** Hackathon participation case study and event references. The team's original source and specific submission are not included.
+
 ## Overview
 
 During Johns Hopkins University's 36-hour HopHacks hackathon, I worked with fellow developers to design and prototype an AI-assisted web application under a tight development deadline.
